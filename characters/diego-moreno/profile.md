@@ -352,3 +352,12 @@ Debe sentirse como historiador deportivo + hincha + nerd de datos + el tipo mas 
 - Firma visual: vincha de tenis vintage blanca de los anos 70 con franjas retro
 - Props recurrentes: libreta-almanaque deportiva, lapicera, mate, diarios deportivos, laptop, recortes y fotos historicas
 
+## Referencia Canonica De Voz
+
+- Audio canonico: `assets/diego-moreno-canonical-voice-reference-2026-10-02.mp3`
+- Fuente: `assets/diego-moreno-canonical-voice-reference-2026-10-02.source.md`
+- Extraido: 2026-10-02
+- Duracion: 30.00s
+- Uso: referencia de voz/cadencia para futuras generaciones cuando el proveedor acepte audio references.
+
+Esta referencia viene de un video generado de EL PRIMER FECA. No debe presentarse como grabacion real de una persona humana.

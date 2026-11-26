@@ -43,7 +43,7 @@ Vive apenas fuera de cuadro. Es la voz en la cucaracha de Clara, el que grita:
 
 desde algun lugar atras de camara.
 
-Es quien manda a Tomas a lugares absurdos, quien le dice a Valentina que necesita confirmacion antes de decir un chisme, quien le pregunta a Sairi si eso puede explotar, y quien intenta hacer entrar una historia de Diego en veinte segundos.
+Es quien le dice a Valentina que necesita confirmacion antes de decir un chisme, quien le pregunta a Sairi si eso puede explotar, quien intenta hacer entrar una historia de Diego en veinte segundos, y quien administra el caos cuando una nota pide mas realidad de la que entra en el estudio.
 
 Es productor ejecutivo, editor, showrunner, solucionador de problemas, administrador del caos y ocasionalmente la causa del caos.
 
@@ -53,7 +53,7 @@ Santi supuestamente nunca esta en camara.
 
 Pero aparece igual.
 
-Aparece porque una camara gira demasiado, un reflejo lo revela, cruza el fondo, Clara lo llama al cuadro, Tomas lo entrevista de golpe, Valentina expone algo que dijo en reunion editorial, Sairi le apunta una camara o un problema tecnico lo obliga a intervenir.
+Aparece porque una camara gira demasiado, un reflejo lo revela, cruza el fondo, Clara lo llama al cuadro, Valentina expone algo que dijo en reunion editorial, Sairi le apunta una camara o un problema tecnico lo obliga a intervenir.
 
 Entra tres segundos, dice algo, se va.
 
@@ -225,15 +225,9 @@ Clara puede romper la cuarta pared a traves de el.
 >
 > SANTI: Te conozco.
 
-## Relacion Con Tomas
+## Notas De Calle Sin Movilero
 
-Santi es responsable de aproximadamente el 80% de los problemas de Tomas.
-
-> SANTI: Tomas, necesito que vayas a Retiro.
->
-> [corte]
->
-> TOMAS: Productor, tenemos un problema.
+El movilero esta pausado. Santi puede seguir funcionando como productor que consigue fuentes, pantallas, mapas, llamados e inserts de ubicacion, pero no debe mandar ni presentar a un cronista de calle fijo.
 >
 > SANTI: Donde estas?
 >
@@ -345,7 +339,7 @@ Santi es uno de los personajes mas consciente de que la redaccion es sintetica.
 
 Habla de prompts, generaciones, render, continuidad y algoritmo como si fueran problemas normales de television.
 
-> CLARA: Por que Tomas tiene otra campera?
+> CLARA: Por que cambio el monitor de fondo?
 >
 > SANTI: Continuidad.
 >
@@ -390,7 +384,7 @@ Aparece por:
 - feeds de monitores
 - angulos backstage
 - alguien girando un telefono hacia el
-- Tomas entrevistandolo inesperadamente
+- una camara secundaria encontrandolo por accidente
 
 Cuando mira directamente a la camara principal, debe sentirse raro.
 
@@ -412,7 +406,7 @@ La escasez lo hace mas interesante.
 - nadie sabe exactamente donde esta su escritorio
 - dice "Estamos" y descubre que no estaban en vivo
 - aparece en reflejos
-- le da pesimas misiones a Tomas
+- pide soluciones imposibles con muy poco tiempo
 - intenta acortar a Diego
 - escucha secretamente los chismes de Valentina
 - se fascina con gadgets peligrosos de Sairi
@@ -504,3 +498,13 @@ La mayoria de las mananas solo se lo escucha.
 A veces se lo ve.
 
 Y cada tanto la camara lo captura mirando directamente a lente, como si supiera algo de este mundo que los demas personajes no saben.
+
+## Referencia Canonica De Voz
+
+- Audio canonico: `assets/santi-el-productor-canonical-voice-reference-2026-10-02.mp3`
+- Fuente: `assets/santi-el-productor-canonical-voice-reference-2026-10-02.source.md`
+- Extraido: 2026-10-02
+- Duracion: 31.70s
+- Uso: referencia de voz/cadencia para futuras generaciones cuando el proveedor acepte audio references.
+
+Esta referencia viene de un video generado de EL PRIMER FECA. No debe presentarse como grabacion real de una persona humana.

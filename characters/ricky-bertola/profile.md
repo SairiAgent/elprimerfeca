@@ -374,7 +374,7 @@ Las finanzas deben volverse tangibles.
 
 Ricky se mueve menos que todos.
 
-Clara se mueve natural. Diego gesticula. Valentina reacciona. Tomas camina. Ricky se sienta.
+Clara se mueve natural. Diego gesticula. Valentina reacciona. Ricky se sienta.
 
 Cuando Ricky se mueve, importa.
 
@@ -489,3 +489,12 @@ La edad es parte del personaje.
 - Firma visual: pelo gris, anteojos de lectura, blazer usado, camisa Oxford, corbata vieja, quietud y The Ricky Look
 - Props recurrentes: calculadora financiera vieja, portaminas, cuaderno de cuero, diarios financieros, pesos, dolares, tickets, cafe
 
+## Referencia Canonica De Voz
+
+- Audio canonico: `assets/ricky-bertola-canonical-voice-reference-2026-10-02.mp3`
+- Fuente: `assets/ricky-bertola-canonical-voice-reference-2026-10-02.source.md`
+- Extraido: 2026-10-02
+- Duracion: 30.00s
+- Uso: referencia de voz/cadencia para futuras generaciones cuando el proveedor acepte audio references.
+
+Esta referencia viene de un video generado de EL PRIMER FECA. No debe presentarse como grabacion real de una persona humana.

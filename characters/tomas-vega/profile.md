@@ -1,13 +1,23 @@
 # Tomas Vega
 
+## Referencia Canonica De Voz
+
+- Estado: pendiente.
+- Motivo: Tomas aparece en el piloto de elenco, pero no hay un video individual limpio en el log diario; el piloto mezcla voces y no sirve como referencia canonica sin recorte manual.
+- Proxima accion: despues de generar/publicar un clip individual de Tomas, extraer `assets/tomas-vega-canonical-voice-reference-YYYY-MM-DD.mp3` y documentar la fuente junto a este perfil.
+
 ## Estado
 
-- Status: protagonista definido
-- Aprobado por Santi: si, como movilero / corresponsal de calle
+- Status: PAUSADO / ARCHIVADO TEMPORALMENTE
+- Aprobado por Santi: no usar por ahora; Santi pidio borrarlo de la rotacion el 2026-09-09 hasta repensar el cronista de calle / notero / movilero
 - Fecha de alta: 2026-09-06
 - Rol: field reporter / street correspondent de EL PRIMER FECA
 - Edad: 34
 - Ubicacion: tecnicamente Buenos Aires; en la practica, donde este pasando algo interesante
+
+## Instruccion Vigente
+
+No usar a Tomas Vega en Reels, prompts, covers, guiones, ensambles, gags, referencias visuales ni asignacion de historias. Este archivo queda solo como archivo historico hasta que Santi explicite una nueva version del rol o reactive el personaje.
 
 ## Esencia
 
@@ -325,4 +335,3 @@ Trae imprevisibilidad a una redaccion sintetica. Esa es la paradoja: Tomas es co
 - Referencia visual principal: `assets/tomas-vega-reference-2026-09-06.jpg`
 - Firma visual: gorra bordo gastada y campera de campo oliva/marron
 - Props recurrentes: microfono negro con mic flag de EL PRIMER FECA, mochila, bufanda, zapatos comodos
-

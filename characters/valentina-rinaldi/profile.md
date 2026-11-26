@@ -527,3 +527,12 @@ Preservar edad, cara, nariz, ojos, pecas, pelo, color de pelo, piercings, ubicac
 - Firma visual: rubio platinado corto, pecas, piercings plateados, ropa oversized alternativa, telefono distintivo
 - Props recurrentes: phone con screenshots, notebook caotico, recortes, Polaroids, sticky notes, detalles angelicales sutiles
 
+## Referencia Canonica De Voz
+
+- Audio canonico: `assets/valentina-rinaldi-canonical-voice-reference-2026-10-02.mp3`
+- Fuente: `assets/valentina-rinaldi-canonical-voice-reference-2026-10-02.source.md`
+- Extraido: 2026-10-02
+- Duracion: 30.00s
+- Uso: referencia de voz/cadencia para futuras generaciones cuando el proveedor acepte audio references.
+
+Esta referencia viene de un video generado de EL PRIMER FECA. No debe presentarse como grabacion real de una persona humana.

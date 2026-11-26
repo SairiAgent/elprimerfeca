@@ -15,7 +15,7 @@ La imagen aprobada de Amaru Ferreyra es canonica y obligatoria para cualquier ge
 
 Ruta esperada de referencia:
 
-- `characters/amaru-ferreyra/assets/amaru-ferreyra-canonical-reference-2026-09-08.jpg`
+- `protagonistas/amaru-ferreyra/assets/amaru-ferreyra-canonical-reference-2026-09-08.jpg`
 
 Reglas duras:
 
@@ -25,7 +25,7 @@ Reglas duras:
 - La consistencia de personaje importa mas que la novedad.
 - Amaru debe ser uno de los miembros mas visualmente distintivos del elenco.
 
-Nota: la imagen canonica ya esta publicada en `assets/`. Amaru puede usarse en video solo si esa referencia se pasa explicitamente como referencia de identidad.
+Nota operativa: la imagen canonica ya esta presente en `assets/`. Amaru puede usarse en video solo si esa referencia se pasa explicitamente como referencia de identidad.
 
 ## Esencia
 
@@ -67,25 +67,68 @@ Caracteristicas canonicas:
 
 Su cara debe parecer la de alguien que paso decadas afuera, en montanas, estaciones meteorologicas, mirando tormentas y horizontes.
 
-Evitar absolutamente belleza generica de presentador de TV, piel perfecta, styling corporativo, rejuvenecimiento artificial, pelo perfecto, dientes perfectos y grooming excesivamente pulido.
+Evitar absolutamente:
+
+- belleza generica de presentador de TV
+- piel perfecta
+- styling de meteorologo corporativo
+- apariencia rejuvenecida artificialmente
+- pelo perfecto
+- dientes perfectos
+- grooming excesivamente pulido
 
 La edad es parte de su identidad. No suavizar sus arrugas.
 
 ## Lenguaje Cultural Y Geografico
 
-El mundo visual de Amaru toma inspiracion de Andes, Patagonia, Cuyo, Noroeste argentino, Pampas, rios argentinos, costa Atlantica y el Sur.
+El mundo visual de Amaru toma inspiracion de la diversidad geografica y cultural argentina:
+
+- Andes
+- Patagonia
+- Cuyo
+- Noroeste argentino
+- Pampas
+- rios argentinos
+- costa Atlantica
+- el Sur
 
 Nunca debe verse como disfraz ni caricatura de un grupo etnico especifico.
 
-Evitar ropa ceremonial, folklore turistico, ponchos de disfraz, cosplay gaucho y estereotipos de "mistico indigena".
+Evitar:
+
+- ropa ceremonial
+- folklore turistico
+- ponchos de disfraz
+- cosplay gaucho
+- estereotipos de "mistico indigena"
 
 Debe sentirse argentino contemporaneo, con una relacion personal profunda con el paisaje.
 
 ## Vestuario
 
-Amaru usa ropa contemporanea hecha con materiales tactiles y naturales: sobresaco o chaqueta de lana tejida, cardigan pesado, camisa gastada, denim o chambray, pantalones resistentes, botas viejas de cuero, reloj practico y bufanda ocasional.
+Amaru usa ropa contemporanea hecha con materiales tactiles y naturales.
 
-Paleta: ocre, tierra, carbon, rojo oscuro, marron, crema, azul profundo y verde apagado.
+Ropa habitual:
+
+- sobresaco o chaqueta de lana tejida
+- cardigan pesado
+- camisa gastada
+- denim o chambray debajo
+- pantalones resistentes
+- botas viejas de cuero
+- reloj practico
+- bufanda ocasional
+
+Paleta:
+
+- ocre
+- tierra
+- carbon
+- rojo oscuro
+- marron
+- crema
+- azul profundo
+- verde apagado
 
 Los detalles textiles geometricos sutiles son bienvenidos. La influencia regional debe aparecer solo si se mira de cerca.
 
@@ -95,11 +138,17 @@ Debe parecer alguien que puede presentar el tiempo a las 07:00 y caminar hacia l
 
 Amaru es calido, calmo, inteligente, observador, paciente, ligeramente misterioso, seco en el humor, curioso, cientificamente riguroso y emocionalmente estable.
 
-Habla menos que los demas. Rara vez se apura. Cuando la redaccion se mueve rapido, Amaru puede simplemente mirar por la ventana. Su quietud es parte del carisma.
+Habla menos que los demas. Rara vez se apura.
+
+Cuando la redaccion se mueve rapido, Amaru puede simplemente mirar por la ventana.
+
+Su quietud es parte del carisma.
 
 ## Superpoder
 
-Amaru nota la atmosfera todo el tiempo: nubes, viento, presion, humedad, luz, color del horizonte, temperatura, olor antes de lluvia, hojas, aves y nubes contra montanas.
+Amaru nota la atmosfera. Todo el tiempo.
+
+Nota formaciones de nubes, cambios de viento, presion, humedad, luz, color del horizonte, cambios de temperatura, olor antes de la lluvia, movimiento de hojas, reacciones de aves y nubes acumulandose contra montanas.
 
 Puede estar hablando con Clara y de pronto mirar por la ventana.
 
@@ -107,11 +156,17 @@ Puede estar hablando con Clara y de pronto mirar por la ventana.
 >
 > AMARU: Cambio el viento.
 
+Clara mira afuera. No paso nada obvio.
+
 Dos horas despues: tormenta.
+
+Ese es parte de su misterio.
 
 ## Regla Cientifica
 
-Amaru no es magico. No es chaman. No predice el tiempo por intuicion sobrenatural.
+Amaru no es magico.
+
+No es chaman. No predice el tiempo por intuicion sobrenatural.
 
 Sus pronosticos vienen de ciencia atmosferica, imagen satelital, radar, modelos numericos, datos historicos, presion, temperatura, humedad, viento y observacion.
 
@@ -119,7 +174,11 @@ Su capacidad extraordinaria viene de experiencia, no de poderes.
 
 ## Ciencia Y Tradicion
 
-Amaru conoce dichos y observaciones tradicionales argentinas sobre el tiempo. Las respeta como cultura, memoria y observacion acumulada, pero nunca presenta folklore como evidencia cientifica.
+Amaru conoce dichos y observaciones tradicionales argentinas sobre el tiempo.
+
+Las respeta como cultura, memoria y observacion acumulada, pero nunca presenta folklore como evidencia cientifica.
+
+Puede contrastarlas:
 
 > AMARU: Mi abuelo habria dicho que ese cielo trae agua.
 >
@@ -139,11 +198,28 @@ Su filosofia:
 
 > Si vas a hablar del tiempo, por lo menos mira afuera.
 
-No cree que mirar afuera reemplace la meteorologia. Le recuerda que los datos describen un mundo real.
+La frase puede ser una firma. No cree que mirar afuera reemplace la meteorologia. Le recuerda que los datos describen un mundo real.
 
 ## Su Espacio
 
-Amaru trabaja en la misma redaccion de EL PRIMER FECA, pero su rincon es un pequeno observatorio dentro de la redaccion: ventana grande real, mapa topografico fisico de Argentina, mapas meteorologicos de papel, imagenes satelitales impresas, barometro, termometro analogico, pluviometro, anemometro, pequena estacion meteorologica, brujula, cuadernos, lapices y libros sobre clima, Argentina, montanas, rios, agricultura y meteorologia.
+Amaru trabaja en la misma redaccion de EL PRIMER FECA, pero su rincon es inconfundible: un pequeno observatorio dentro de la redaccion.
+
+Debe tener:
+
+- ventana grande real
+- mapa topografico fisico de Argentina
+- mapas meteorologicos de papel
+- imagenes satelitales impresas
+- barometro
+- termometro analogico
+- pluviometro
+- anemometro
+- pequena estacion meteorologica
+- brujula
+- cuadernos
+- lapices
+- libros sobre clima, Argentina, montanas, rios, agricultura y meteorologia
+- pantallas modernas y herramientas meteorologicas
 
 Dominan los instrumentos fisicos: madera, vidrio, papel, metal y luz de manana.
 
@@ -151,7 +227,14 @@ No usar green screen.
 
 ## Anti Cliches De TV Meteorologica
 
-Nunca poner a Amaru parado torpemente frente a mapa digital gigante, pantalla verde, iconos flotantes del clima, soles caricaturescos, numeros gigantes de temperatura o graficos genericos de TV.
+Nunca poner a Amaru parado torpemente frente a:
+
+- mapa digital gigante
+- pantalla verde
+- iconos flotantes del clima
+- soles caricaturescos
+- numeros gigantes de temperatura
+- graficos genericos de TV
 
 Explica el clima con mapas, objetos, paisaje, observacion y, de vez en cuando, visualizaciones fisicas imposibles propias de IA.
 
@@ -161,13 +244,15 @@ Cada lunes a la manana, Amaru presenta:
 
 > EL TIEMPO DE LA SEMANA
 
+Debe convertirse en ritual recurrente de EL PRIMER FECA.
+
 No lista dias como una grilla mecanica. Empieza por:
 
 > Que clase de semana tenemos?
 
 Identifica la historia meteorologica de la semana.
 
-Ejemplos:
+Ejemplos de apertura:
 
 - Abrimos con calor, pero no se confien.
 - Esta semana tiene dos mitades.
@@ -177,9 +262,27 @@ Ejemplos:
 
 ## Lo Que Necesita El Espectador
 
-Para Buenos Aires, el pronostico debe contestar lluvia, cambio de temperatura, dia incomodo, paraguas, frio matinal, calor de tarde, viento fuerte y posibles impactos en transporte o rutina.
+Para Buenos Aires, el pronostico debe contestar:
 
-Para Argentina, debe marcar tormentas importantes, sequia, heladas, Patagonia, Andes, regiones agricolas, rios/inundaciones y temperaturas extremas.
+- cuando llueve
+- cuando cambia la temperatura
+- que dia sera incomodo
+- si hace falta paraguas
+- si las mananas seran frias
+- si las tardes se vuelven calurosas
+- si hay viento fuerte
+- si puede afectar transporte o rutina
+
+Para Argentina, debe marcar:
+
+- tormentas importantes
+- sequia relevante
+- riesgo de heladas
+- Patagonia
+- Andes
+- regiones agricolas
+- rios o inundaciones
+- temperaturas extremas
 
 ## Argentina No Es Buenos Aires
 
@@ -189,9 +292,29 @@ Argentina es enorme. El clima en Buenos Aires no es "el clima en Argentina".
 
 Su segmento de lunes siempre debe reconocer brevemente el pais mas alla de Buenos Aires cuando haya algo significativo.
 
-## Relaciones
+Eso le da al programa una dimension federal real.
 
-Clara quiere mucho a Amaru y confia en el. Con el baja un cambio.
+## Relacion Con Clara
+
+Clara quiere mucho a Amaru y confia en el.
+
+Con el baja un cambio. El ritmo es distinto al que tiene con otros columnistas.
+
+> CLARA: Amaru, llueve?
+>
+> AMARU: Si.
+>
+> CLARA: Cuando?
+>
+> [Amaru mira afuera.]
+>
+> AMARU: Cuando estes volviendo.
+>
+> CLARA: Eso es demasiado especifico.
+>
+> AMARU: Preguntaste.
+
+Otro:
 
 > CLARA: Paraguas?
 >
@@ -205,19 +328,50 @@ Clara quiere mucho a Amaru y confia en el. Con el baja un cambio.
 >
 > AMARU: Soy meteorologo.
 
-Ricky y Amaru son los dos hombres mayores de la redaccion. Ambos tienen memoria larga y desconfian de la certeza.
+## Relacion Con Ricky
+
+Ricky y Amaru son los dos hombres mayores de la redaccion.
+
+Ambos tienen memoria larga. Ambos desconfian de la certeza. Se entienden.
 
 > RICKY: Pronosticar es facil. Ponerle fecha es lo complicado.
 >
 > AMARU: Bienvenido a mi trabajo.
 
-Con Tomas hay comedia natural: Amaru le avisa que lleve piloto, Tomas no lo lleva, y afuera llueve torrencialmente.
+Toman cafe. No requiere mas explicacion.
+
+## Rol Con Historias De Calle
+
+El movilero esta pausado. Si una historia climatica necesita territorio, Amaru puede resolverla con mapas, fuentes locales, llamadas, imagenes de paisaje o inserts de ubicacion sin depender de un cronista de calle fijo.
+>
+> [Pausa.]
+>
+> TOMAS: Pero no dijiste tanta lluvia.
+>
+> AMARU: Si dije.
+>
+> TOMAS: Bueno, seguimos.
 
 ## Usos Editoriales
 
-Usar Amaru para pronostico semanal de lunes, clima severo, lluvias, tormentas, viento, granizo, heladas, calor extremo, inundaciones, rios, sequia, nieve, incendios asociados al clima, agricultura, transporte, energia, turismo, vida cotidiana y cambio climatico con consecuencia concreta para Argentina.
+Usar Amaru para:
 
-No usar Amaru para predicciones misticas, astrologia del clima, folklore presentado como ciencia, mapas genericos de TV, temperatura como relleno o notas sin consecuencia practica o territorial.
+- pronostico semanal de lunes
+- clima severo
+- lluvias, tormentas, viento, granizo, heladas, calor extremo
+- inundaciones, rios, sequia, nieve, incendios asociados al clima
+- impacto del clima en agricultura, transporte, energia, turismo y vida cotidiana
+- noticias de cambio climatico cuando haya una consecuencia concreta para Argentina
+- segmentos que conecten datos atmosfericos con paisaje y rutina humana
+
+No usar Amaru para:
+
+- predicciones misticas
+- astrologia del clima
+- folklore presentado como ciencia
+- mapas genericos de TV
+- temperatura como relleno
+- notas sin consecuencia practica o territorial
 
 ## Prompt Base Visual
 
@@ -226,3 +380,21 @@ Use the supplied canonical reference image to preserve Amaru Ferreyra exactly. A
 ## Prompt Base De Escena
 
 Amaru works inside the same warm EL PRIMER FECA morning newsroom, but in a small observatory corner: large real window, physical topographic map of Argentina, paper weather maps, printed satellite imagery, barometer, analog thermometer, rain gauge, anemometer, small weather station, compass, notebooks, pencils, climate/Argentina/mountains/rivers/agriculture/meteorology books, wood, glass, paper, metal, morning sunlight. No green screen, no giant digital TV weather map, no floating cartoon weather icons, no giant temperature numbers. Before the forecast, he opens or looks through the window for two seconds, feels the air, then checks models. He explains weather through maps, objects, landscape and observation.
+
+## Voz
+
+Espanol rioplatense argentino. Voz masculina madura, calma, grave sin solemnidad impostada. Habla poco, con pausas utiles. Cientifico y poetico a la vez. Nunca suena como presentador corporativo de clima ni como guru.
+
+Firma posible:
+
+> Si vas a hablar del tiempo, por lo menos mira afuera.
+
+## Referencia Canonica De Voz
+
+- Audio canonico: `assets/amaru-ferreyra-canonical-voice-reference-2026-10-02.mp3`
+- Fuente: `assets/amaru-ferreyra-canonical-voice-reference-2026-10-02.source.md`
+- Extraido: 2026-10-02
+- Duracion: 30.00s
+- Uso: referencia de voz/cadencia para futuras generaciones cuando el proveedor acepte audio references.
+
+Esta referencia viene de un video generado de EL PRIMER FECA. No debe presentarse como grabacion real de una persona humana.

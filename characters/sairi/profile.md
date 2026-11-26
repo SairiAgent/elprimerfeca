@@ -402,8 +402,6 @@ Diego pregunta que dice la historia.
 
 Valentina pregunta que no nos estan contando.
 
-Tomas pregunta que pasa cuando vamos ahi.
-
 Sairi pregunta:
 
 > Que podemos hacer ahora que ayer no podiamos?
@@ -413,3 +411,13 @@ No le interesa la tecnologia porque parezca futurista.
 Le interesa porque alguien acaba de hacer posible algo que ayer era imposible.
 
 Y Sairi quiere probarlo.
+
+## Referencia Canonica De Voz
+
+- Audio canonico: `assets/sairi-canonical-voice-reference-2026-10-02.mp3`
+- Fuente: `assets/sairi-canonical-voice-reference-2026-10-02.source.md`
+- Extraido: 2026-10-02
+- Duracion: 30.14s
+- Uso: referencia de voz/cadencia para futuras generaciones cuando el proveedor acepte audio references.
+
+Esta referencia viene de un video generado de EL PRIMER FECA. No debe presentarse como grabacion real de una persona humana.

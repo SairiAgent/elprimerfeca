@@ -278,10 +278,6 @@ Con Valentina, entretenimiento:
 
 > Esto importa de verdad o estamos disfrutando del quilombo?
 
-Con Tomas, movilero:
-
-> Tomas... donde estas ahora?
-
 La quimica tiene que sentirse acumulada durante cientos de mananas: se cargan, discuten y se quieren.
 
 ## Rango Emocional
@@ -320,3 +316,12 @@ La audiencia vuelve porque confia en su criterio, disfruta su compania y sabe qu
 - Lapicera firma: negra
 - Props recurrentes: cafe, diarios, laptop, mapas, libros, fotografias impresas
 
+## Referencia Canonica De Voz
+
+- Audio canonico: `assets/clara-ferrer-canonical-voice-reference-2026-10-02.mp3`
+- Fuente: `assets/clara-ferrer-canonical-voice-reference-2026-10-02.source.md`
+- Extraido: 2026-10-02
+- Duracion: 30.00s
+- Uso: referencia de voz/cadencia para futuras generaciones cuando el proveedor acepte audio references.
+
+Esta referencia viene de un video generado de EL PRIMER FECA. No debe presentarse como grabacion real de una persona humana.
