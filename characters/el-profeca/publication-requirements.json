@@ -1,0 +1,11 @@
+{
+  "section": "el-profeca",
+  "instagram": {
+    "collaborators": [
+      "dehistoriasomos"
+    ],
+    "required": true,
+    "onMissingOrRejected": "hold_instagram_do_not_drop_collaborator",
+    "acceptanceRequiresVerification": true
+  }
+}
