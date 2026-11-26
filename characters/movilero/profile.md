@@ -2,16 +2,20 @@
 
 ## Estado
 
-- Status: rol asignado
-- Aprobado por Santi: si, como Tomas Vega
+- Status: PAUSADO / ARCHIVADO TEMPORALMENTE
+- Aprobado por Santi: no usar por ahora; Santi pidio borrar el notero/movilero el 2026-09-09 hasta repensar como debe funcionar
 - Fecha de alta: 2026-09-06
 - Carpeta canonica del personaje: `../tomas-vega/`
 
+## Instruccion Vigente
+
+No usar este rol para seleccionar personajes, escribir guiones, armar prompts, generar covers o resolver notas de calle. Las historias con territorio/calle deben cubrirse con otros protagonistas activos y recursos visuales de ubicacion, sin convertir al movilero en personaje.
+
 ## Rol En El Noticiero
 
-Sale del estudio. Cubre escenas externas, simulacros, vox pops ficcionales, calle y caos controlado.
+Rol pausado. No cubre escenas externas, simulacros, vox pops ficcionales, calle ni caos controlado mientras Santi redefine si EL PRIMER FECA necesita un cronista de calle y como deberia funcionar.
 
-El movilero ya tiene identidad propia: Tomas Vega. Usar `protagonistas/tomas-vega/profile.md` como fuente canonica.
+No usar `protagonistas/tomas-vega/profile.md` como fuente canonica activa.
 
 ## Voz
 
